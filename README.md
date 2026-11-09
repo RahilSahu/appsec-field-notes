@@ -17,6 +17,7 @@ linked from each post.
 | [JWT security: how to audit a token by hand](posts/jwt-security-audit.md) | alg none, weak HMAC secrets, expiry and claim mistakes, decoded step by step |
 | [SPF, DMARC and DKIM: why spoofing your domain is probably trivial](posts/email-auth-spf-dmarc-dkim.md) | The three records that stop email spoofing, and why p=none means you have not started |
 | [The RLO filename trick: when a PDF is not a PDF](posts/rlo-filename-spoofing.md) | Right-to-Left Override filename spoofing, how it renders, and how to detect it |
+| [Subdomain takeover basics: the dangling DNS record that hands out your domain](posts/subdomain-takeover-basics.md) | How dangling CNAMEs get claimed, how to verify one safely, and the one-line fix |
 
 ## Why these exist
 
