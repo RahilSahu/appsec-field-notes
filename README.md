@@ -19,6 +19,7 @@ linked from each post.
 | [The RLO filename trick: when a PDF is not a PDF](posts/rlo-filename-spoofing.md) | Right-to-Left Override filename spoofing, how it renders, and how to detect it |
 | [Subdomain takeover basics: the dangling DNS record that hands out your domain](posts/subdomain-takeover-basics.md) | How dangling CNAMEs get claimed, how to verify one safely, and the one-line fix |
 | [SSRF testing checklist: how to test a URL fetcher without setting anything on fire](posts/ssrf-testing-checklist.md) | Finding URL fetchers, proving the fetch, probing internal addresses, and the parser tricks that defeat blocklists |
+| [IDOR testing method: finding broken access control without touching other people's data](posts/idor-testing-method.md) | The two-account method for broken object level authorisation: replaying your own object ids as another user, and what actually counts as proof |
 
 ## Why these exist
 
