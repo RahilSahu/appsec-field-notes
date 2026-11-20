@@ -20,6 +20,7 @@ linked from each post.
 | [Subdomain takeover basics: the dangling DNS record that hands out your domain](posts/subdomain-takeover-basics.md) | How dangling CNAMEs get claimed, how to verify one safely, and the one-line fix |
 | [SSRF testing checklist: how to test a URL fetcher without setting anything on fire](posts/ssrf-testing-checklist.md) | Finding URL fetchers, proving the fetch, probing internal addresses, and the parser tricks that defeat blocklists |
 | [IDOR testing method: finding broken access control without touching other people's data](posts/idor-testing-method.md) | The two-account method for broken object level authorisation: replaying your own object ids as another user, and what actually counts as proof |
+| [Inside a fake-cheat stealer campaign: how lure repos deliver malware](posts/fake-cheat-stealer-campaign.md) | Anatomy of real lure repositories: fake release links, decoy source, password-protected archives, redirector kits, and the four-group checklist for grading them without running anything |
 
 ## Why these exist
 
