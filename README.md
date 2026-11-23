@@ -21,6 +21,7 @@ linked from each post.
 | [SSRF testing checklist: how to test a URL fetcher without setting anything on fire](posts/ssrf-testing-checklist.md) | Finding URL fetchers, proving the fetch, probing internal addresses, and the parser tricks that defeat blocklists |
 | [IDOR testing method: finding broken access control without touching other people's data](posts/idor-testing-method.md) | The two-account method for broken object level authorisation: replaying your own object ids as another user, and what actually counts as proof |
 | [Inside a fake-cheat stealer campaign: how lure repos deliver malware](posts/fake-cheat-stealer-campaign.md) | Anatomy of real lure repositories: fake release links, decoy source, password-protected archives, redirector kits, and the four-group checklist for grading them without running anything |
+| [API rate limiting and abuse: how to test whether a limit actually stops anyone](posts/api-rate-limiting-and-abuse.md) | Finding the endpoints that hurt, sending a controlled burst, testing how the limit counts, and what a good fix looks like |
 
 ## Why these exist
 
