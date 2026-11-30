@@ -22,6 +22,7 @@ linked from each post.
 | [IDOR testing method: finding broken access control without touching other people's data](posts/idor-testing-method.md) | The two-account method for broken object level authorisation: replaying your own object ids as another user, and what actually counts as proof |
 | [Inside a fake-cheat stealer campaign: how lure repos deliver malware](posts/fake-cheat-stealer-campaign.md) | Anatomy of real lure repositories: fake release links, decoy source, password-protected archives, redirector kits, and the four-group checklist for grading them without running anything |
 | [API rate limiting and abuse: how to test whether a limit actually stops anyone](posts/api-rate-limiting-and-abuse.md) | Finding the endpoints that hurt, sending a controlled burst, testing how the limit counts, and what a good fix looks like |
+| [Password storage with modern hashing: what I actually check in a review](posts/password-storage-modern-hashing.md) | Argon2id, bcrypt, or scrypt, unique salts, the pepper question, and how to verify a hash when the database leaks |
 
 ## Why these exist
 
