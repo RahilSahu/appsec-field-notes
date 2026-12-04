@@ -24,6 +24,42 @@ linked from each post.
 | [API rate limiting and abuse: how to test whether a limit actually stops anyone](posts/api-rate-limiting-and-abuse.md) | Finding the endpoints that hurt, sending a controlled burst, testing how the limit counts, and what a good fix looks like |
 | [Password storage with modern hashing: what I actually check in a review](posts/password-storage-modern-hashing.md) | Argon2id, bcrypt, or scrypt, unique salts, the pepper question, and how to verify a hash when the database leaks |
 
+## How each post is written
+
+Every post follows the same pattern, because that is the pattern a
+finding has to survive in a real report:
+
+1. What the issue is, in plain language, with the standard it maps to
+   where one exists (for example OWASP API Security Top 10 for broken
+   object level authorisation).
+2. How to test for it, step by step, with the exact commands or
+   requests to send.
+3. What actually counts as proof, and what does not.
+4. How to fix it, written for the developer who has to do the work.
+5. Where relevant, how the finding is worded in an assessment report.
+
+The testing methods stay inside authorised scope by design: the IDOR
+post uses two accounts you own, the SSRF post proves the fetch before
+probing anything internal, and no post needs another user's real data
+to make its point.
+
+## Project structure
+
+```text
+posts/    one Markdown file per post, named after its topic
+README.md this index, with the post list kept in the table above
+```
+
+There is no build step and nothing to install: the posts are plain
+Markdown and read directly on GitHub.
+
+## Author
+
+Rahil Sahu, Penetration Tester and Application Security Engineer.
+
+- GitHub: [@RahilSahu](https://github.com/RahilSahu)
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+
 ## Why these exist
 
 Interviewers and clients both ask the same thing in different words:
