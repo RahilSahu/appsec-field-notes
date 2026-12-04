@@ -1,0 +1,32 @@
+# AppSec Field Notes
+
+> Short, practical application security posts written from real assessment work. No theory for its own sake: every post explains what the issue is, how to test for it, and how to fix it, with commands you can run.
+
+## What it is
+
+A growing set of field notes by Rahil Sahu, Penetration Tester and Application Security Engineer. The companion tools live in his other repositories and are linked from each post.
+
+## Posts
+
+- [HTTP security headers, explained honestly](https://github.com/RahilSahu/appsec-field-notes/blob/main/posts/http-security-headers.md): which headers actually matter, which are theatre, and how to check a site in one command
+- [File upload security: the testing checklist I actually use](https://github.com/RahilSahu/appsec-field-notes/blob/main/posts/file-upload-security-checklist.md): extension, magic bytes, polyglots, path traversal, and the checks most upload handlers miss
+- [JWT security: how to audit a token by hand](https://github.com/RahilSahu/appsec-field-notes/blob/main/posts/jwt-security-audit.md): alg none, weak HMAC secrets, expiry and claim mistakes, decoded step by step
+- [SPF, DMARC and DKIM: why spoofing your domain is probably trivial](https://github.com/RahilSahu/appsec-field-notes/blob/main/posts/email-auth-spf-dmarc-dkim.md): the three records that stop email spoofing, and why p=none means you have not started
+- [The RLO filename trick: when a PDF is not a PDF](https://github.com/RahilSahu/appsec-field-notes/blob/main/posts/rlo-filename-spoofing.md): Right-to-Left Override filename spoofing, how it renders, and how to detect it
+- [Subdomain takeover basics](https://github.com/RahilSahu/appsec-field-notes/blob/main/posts/subdomain-takeover-basics.md): how dangling CNAMEs get claimed, how to verify one safely, and the one-line fix
+- [SSRF testing checklist](https://github.com/RahilSahu/appsec-field-notes/blob/main/posts/ssrf-testing-checklist.md): finding URL fetchers, proving the fetch, probing internal addresses, and the parser tricks that defeat blocklists
+- [IDOR testing method](https://github.com/RahilSahu/appsec-field-notes/blob/main/posts/idor-testing-method.md): the two-account method for broken object level authorisation, and what actually counts as proof
+
+## Who it is for
+
+Application security engineers, penetration testers and developers who want field-tested checks rather than theory.
+
+## Links
+
+- Repository: https://github.com/RahilSahu/appsec-field-notes
+
+## Author
+Rahil Sahu, Penetration Tester and Application Security Engineer (4.8 years, TeamLease RegTech). Expertise: application security, VAPT, cloud security (AWS and Azure), AI security and LLM security, API security, OWASP.
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
